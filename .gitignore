@@ -1,0 +1,21 @@
+# Secrets & personal data — never commit these
+.env
+profile.json
+uploads/
+
+# Local database
+*.db
+*.db-shm
+*.db-wal
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+*.egg-info/
+dist/
+build/
+
+# OS
+.DS_Store
+Thumbs.db
